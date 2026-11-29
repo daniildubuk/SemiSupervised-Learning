@@ -17,13 +17,9 @@
 ## 2. Данные
 
 Датасет - Fashion-MNIST
-
-### 2.1 Источник и лицензия
-
-Источник - https://www.kaggle.com/datasets/zalando-research/fashionmnist/data  
 Лицензия - The MIT License (MIT) Copyright © [2017] Zalando SE, https://tech.zalando.com
 
-### 2.2 Описание данных
+### 2.1 Описание данных
 
 Набор изображений предметов одежды. Он содержит 70 000 изображений в оттенках серого размером 28×28 пикселей. Каждый объект относится к одному из десяти классов.
 
@@ -58,4 +54,4 @@
 
 - Обучение с частичным привлечением учителя [Электронный ресурс] // Викиконспекты. — URL: https://neerc.ifmo.ru/wiki/index.php?title=%D0%9E%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D1%81_%D1%87%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%BD%D1%8B%D0%BC_%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC_%D1%83%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8F (дата обращения: 28.11.2026).
 - Fashion MNIST [Электронный ресурс] // Kaggle : [сайт]. — URL:
-  https://www.kaggle.com/datasets/zalando-research/fashionmnist/data (дата обращения: 29.11.2026).
+  https://www.kaggle.com/datasets/zalando-research/fashionmnist/data (дата обращения: 28.11.2026).
